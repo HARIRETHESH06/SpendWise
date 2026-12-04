@@ -1,0 +1,8 @@
+{
+  "ConnectionStrings": {
+    "Default": "postgresql://USER:PASSWORD@ep-your-host.region.aws.neon.tech/neondb?sslmode=require"
+  },
+  "Gemini": {
+    "ApiKey": ""
+  }
+}

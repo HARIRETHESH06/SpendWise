@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+.vs/
+# Local secrets (database connection string and Gemini key go here, never commit it)
+appsettings.Development.json
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Misc
+.DS_Store
+*.log
